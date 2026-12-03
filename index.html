@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Facet: facial proportion analysis that stays on your device</title>
+  <meta name="description" content="Measure 18 facial proportions from one photo, privately in your browser, and get a phased, non-surgical plan built around your results.">
+  <meta name="theme-color" content="#F2F3F0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10151F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318202F'/%3E%3Cpath d='M16 5 26 14 16 27 6 14Z' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Cpath d='M6 14h20' stroke='%238FA5FF' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top" id="top">
+    <div class="wrap">
+      <a class="mark" href="#/" aria-label="Facet home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 27 14 16 28 5 14Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 14h22M16 4v24" stroke="var(--trace)" stroke-width="1.4"/></svg>
+        Facet
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/sample" class="hide-sm" data-nav="sample">Sample report</a>
+        <a href="#/progress" data-nav="progress">Your scans</a>
+        <a href="#/start" class="btn sm">Start analysis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <a class="mark" href="#/" aria-label="Facet home">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 27 14 16 28 5 14Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 14h22M16 4v24" stroke="var(--trace)" stroke-width="1.4"/></svg>
+          Facet
+        </a>
+        <p style="margin-top:14px">Facial proportion analysis that runs entirely in your browser.</p>
+      </div>
+      <div>
+        <p>Facet is not a medical service and does not diagnose any condition. Measurements come from automated landmark detection on a single photo; lens distance, angle, lighting and expression all affect them. Typical ranges are population approximations and are not standards of beauty.</p>
+        <p>Talk to a qualified professional before any treatment. If thinking about your appearance is causing you distress, speaking to someone you trust or a mental-health professional can help.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

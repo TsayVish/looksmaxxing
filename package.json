@@ -1,0 +1,9 @@
+{
+  "name": "facet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Facial proportion analysis that runs entirely in the browser.",
+  "scripts": {
+    "start": "npx --yes --cache /tmp/facet-npm-cache serve -l 3000 ."
+  }
+}
